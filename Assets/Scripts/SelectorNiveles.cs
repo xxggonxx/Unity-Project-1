@@ -6,7 +6,13 @@ public class SelectorNiveles : MonoBehaviour
 {
     public GameObject panelSeleccionNivel;
     public GameObject panelMenuPrincipal;
-    public AnimacionPanel animacionPanel;
+    public GameObject panelOpciones;
+    public AnimacionPanel animacionPanelNivel;
+    public AnimacionPanel animacionOpciones;
+    public Slider sliderMusica;
+    public Slider sliderEfectos;
+
+
 
     public Sprite estrellaDorada;
     public Sprite estrellaGris;
@@ -46,11 +52,24 @@ public class SelectorNiveles : MonoBehaviour
     public void AbrirSelectorDeNivel()
     {
         panelSeleccionNivel.SetActive(true);
-        StartCoroutine(animacionPanel.PanelesAnimados(animacionPanel.panel));
+        StartCoroutine(animacionPanelNivel.PanelesAnimados(animacionPanelNivel.panel));
     }
     public void CerrarSelectorDeNivel()
     {
         panelSeleccionNivel.SetActive(false);
+    }
+    public void AbrirOpciones()
+    {
+        ConfigurarSliders();
+        sliderEfectos.value = AudioManager.instancia.volumenEfectos;
+        sliderMusica.value = AudioManager.instancia.volumenMusica;
+
+        panelOpciones.SetActive(true);
+        StartCoroutine(animacionOpciones.PanelesAnimados(animacionOpciones.panel));
+    }
+    public void CerrarOpciones()
+    {
+        panelOpciones.SetActive(false);
     }
     public void SalirDelJuego()
     {
@@ -61,6 +80,18 @@ public class SelectorNiveles : MonoBehaviour
     {
         SceneManager.LoadScene(nombreNivel);
     }
+    void ConfigurarSliders()
+    {
+        sliderMusica.onValueChanged.RemoveAllListeners();
+        sliderEfectos.onValueChanged.RemoveAllListeners();
 
+        sliderMusica.onValueChanged.AddListener(
+            AudioManager.instancia.CambiarVolumenMusica
+        );
+
+        sliderEfectos.onValueChanged.AddListener(
+            AudioManager.instancia.CambiarVolumenEfectos
+        );
+    }
 
 }

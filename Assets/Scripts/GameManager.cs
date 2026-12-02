@@ -9,10 +9,15 @@ public class GameManager : MonoBehaviour
     public AnimacionEstrella animacionEstrella;
     public AnimacionPanel animacionVictoria;
     public AnimacionPanel animacionDerrota;
+    public AudioManager audioManager;
 
 
     public bool gameFinished = false;
 
+    void Start()
+    {
+        audioManager = FindFirstObjectByType<AudioManager>();
+    }
 
     public void WinGame()
     {
@@ -25,7 +30,7 @@ public class GameManager : MonoBehaviour
         sistemaEstrellas.CalcularEstrellas();
         victoryPanel.SetActive(true);
         StartCoroutine(animacionVictoria.PanelesAnimados(animacionVictoria.panel));
-
+        audioManager.ReproducirGanarPartida();
         StartCoroutine(animacionEstrella.AnimarTodasLasEstrellas());
         Debug.Log("¡Ganaste!");
 
@@ -41,6 +46,8 @@ public class GameManager : MonoBehaviour
         gameFinished = true;
         losePanel.SetActive(true);
         StartCoroutine(animacionDerrota.PanelesAnimados(animacionDerrota.panel));
+        audioManager.ReproducirPerderPartida();
+
         Debug.Log("¡Perdiste!");
 
     }

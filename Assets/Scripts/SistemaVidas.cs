@@ -15,6 +15,7 @@ public class SistemaVidas : MonoBehaviour
     public TMP_Text lifeText;
     public GameManager gameManager;
     public ParticleSystem particulasExplosion;
+    public AudioManager audioManager;
 
 
     void Start()
@@ -22,6 +23,7 @@ public class SistemaVidas : MonoBehaviour
         currentLife = maxLife;
         playerRenderer = GetComponent<Renderer>();
         ActualizarTexto();
+        audioManager = FindFirstObjectByType<AudioManager>();
     }
 
 
@@ -38,6 +40,7 @@ public class SistemaVidas : MonoBehaviour
         }
 
         currentLife--;
+        audioManager.ReproducirPerderVida();
         ActualizarTexto();
         if(currentLife <= 0)
         {

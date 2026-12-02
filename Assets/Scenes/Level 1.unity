@@ -706,7 +706,19 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 1
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ReproducirBoton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &188291026
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1537,7 +1549,7 @@ GameObject:
   - component: {fileID: 412945408}
   m_Layer: 0
   m_Name: BordesMapa
-  m_TagString: Borde mapa
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1905,6 +1917,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ReproducirBoton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &625567157
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2084,7 +2108,19 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 1
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ReproducirBoton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &667521349
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2226,6 +2262,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionables
   sistemaColeccionables: {fileID: 1838942938}
   efectoColeccionable: {fileID: 8358282673467494734, guid: 7d7f73c4d15a32c43b0ec70cc3340d66, type: 3}
+  audioManager: {fileID: 0}
 --- !u!64 &669997473
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -2262,7 +2299,7 @@ GameObject:
   - component: {fileID: 672627692}
   m_Layer: 0
   m_Name: Borde 4
-  m_TagString: Borde mapa
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -3172,6 +3209,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionables
   sistemaColeccionables: {fileID: 1838942938}
   efectoColeccionable: {fileID: 8358282673467494734, guid: 7d7f73c4d15a32c43b0ec70cc3340d66, type: 3}
+  audioManager: {fileID: 0}
 --- !u!4 &941981436 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 8e3a6c61a48ac3f4695534e65d2cc32b, type: 3}
@@ -3280,6 +3318,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionables
   sistemaColeccionables: {fileID: 1838942938}
   efectoColeccionable: {fileID: 8358282673467494734, guid: 7d7f73c4d15a32c43b0ec70cc3340d66, type: 3}
+  audioManager: {fileID: 0}
 --- !u!64 &1017158476
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3391,7 +3430,7 @@ GameObject:
   - component: {fileID: 1139948308}
   m_Layer: 0
   m_Name: Borde 2
-  m_TagString: Borde mapa
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4049,6 +4088,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: ReproducirBoton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1394953070
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4297,6 +4348,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionables
   sistemaColeccionables: {fileID: 1838942938}
   efectoColeccionable: {fileID: 8358282673467494734, guid: 7d7f73c4d15a32c43b0ec70cc3340d66, type: 3}
+  audioManager: {fileID: 0}
 --- !u!64 &1479384413
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -4813,7 +4865,7 @@ GameObject:
   - component: {fileID: 1633929983}
   m_Layer: 0
   m_Name: Borde 3
-  m_TagString: Borde mapa
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5034,7 +5086,7 @@ GameObject:
   - component: {fileID: 1721249263}
   m_Layer: 0
   m_Name: Obstaculos
-  m_TagString: Untagged
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5273,6 +5325,7 @@ MonoBehaviour:
   animacionEstrella: {fileID: 2060428629}
   animacionVictoria: {fileID: 757759110}
   animacionDerrota: {fileID: 1605248708}
+  audioManager: {fileID: 0}
   gameFinished: 0
 --- !u!1001 &2037224412
 PrefabInstance:
@@ -5377,6 +5430,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Coleccionables
   sistemaColeccionables: {fileID: 1838942938}
   efectoColeccionable: {fileID: 8358282673467494734, guid: 7d7f73c4d15a32c43b0ec70cc3340d66, type: 3}
+  audioManager: {fileID: 0}
 --- !u!64 &2037224416
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -5413,7 +5467,7 @@ GameObject:
   - component: {fileID: 2039204153}
   m_Layer: 0
   m_Name: Borde 1
-  m_TagString: Borde mapa
+  m_TagString: Obstaculo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -5883,6 +5937,7 @@ MonoBehaviour:
   lifeText: {fileID: 207946977}
   gameManager: {fileID: 1896822071}
   particulasExplosion: {fileID: 1804418858887383365, guid: c4bc0a96510195f41adabe9c8b086954, type: 3}
+  audioManager: {fileID: 0}
 --- !u!1 &2110520403
 GameObject:
   m_ObjectHideFlags: 0
